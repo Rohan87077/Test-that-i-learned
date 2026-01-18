@@ -1,0 +1,114 @@
+/* We applied font-family inside this *{} cuz anything inside * applies on everyhthing that is why. */
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+}
+
+#nav{
+    padding: 10px 30px;
+}
+
+/* #nav a{} measn its like targetting only the "a"tags inside the nav it wont change any other tags inside the nav cuz we have kinda called a particular tag inside nav. */
+
+#nav a{
+    color: black;
+    /* "text-decoration: none;" Basically removes the underline under a text of "a tag" */
+    /* text-decoration is a CSS property used to add or remove decorations from text. it has none to remove and underline to add underline line-through to add a line which goes through like a cut and overline to add line above a text. */
+
+    text-decoration: none;
+    font-size: 25px;
+    margin-right: 20px;
+}
+
+/* "#main>h1" means main ke direct andar jo h1 h uspe he apply hoga ye  */
+/* it means an h1 which is not inside a other div but inside the main div */
+/* Order matters! Last rule wins That is why we wrote padding-left below padding*/
+/* BTW. padding: 70px 20px 30px 90px; → top, right, bottom, left */
+/* And padding: 20px 30px -> top bottom(20px), left right (30px) */
+
+#main>h1{
+    font-size: 250px;
+    padding: 70px;
+    padding-left: 225px;
+    font-weight: 400px;
+}
+
+/* If an element is position: absolute; then you cant move it using margin-top etc. but move them using bottom left etc. */
+
+#bottomleft{
+    width: 300px;
+    position: absolute;
+    bottom: 15%;
+    left: 3%;
+    
+}
+
+#bottomleft h3{
+    font-size: 30px;
+}
+
+#bottomleft h4{
+    font-size: 30px;
+
+    /* it means 30px away from the top and for this top is the para "p" cuz nesting order matters for this h4 that p is the top. */
+
+    margin-top: 50px;
+}
+
+#bottomleft p{
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+/* we gave bottombar a width of 100% and we apply justify-content on the width only so this display flex took the 100% width so we have written 100% width means 100% space between so from the leftest to the rightest corner but we have also given a padding so the padding also applies on the display flex */
+
+#bottombar{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 30px 45px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+#bottombar a{
+    color: black;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+#main>img{
+    position: absolute;
+}
+/* #main #first its like more specifying  */
+#main #first{
+    height: 400px;
+    top: 40%;
+    left: 57%;
+}
+
+#main #second{
+    height: 350px;
+    top: 50%;
+    left: 45%;
+}
+
+#main #third{
+    height: 200px;
+    top: 45%;
+    left: 40%;
+}
